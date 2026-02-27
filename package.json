@@ -1,0 +1,19 @@
+{
+  "name": "solidity-local-deploy-learning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learn Solidity by building and deploying simple ERC20 and ERC721 contracts locally with Hardhat.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
